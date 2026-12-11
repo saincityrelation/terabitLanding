@@ -11259,4 +11259,93 @@ fieldset:disabled .btn {
 .container-keunggulan {
   margin-top: 20px;
 }
+
+html {
+        scroll-behavior: smooth;
+}
+
+#Package{
+  scroll-margin-top: 80px;
+}
+
+/* Paket bisa digeser kiri-kanan di layar HP (potrait) */
+@media (max-width: 767.98px) {
+  #Package .package-list {
+    justify-content: flex-start !important;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 1rem;
+    padding: 1rem;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+  #Package .package-list > div {
+    flex: 0 0 auto;
+    scroll-snap-align: center;
+  }
+  #Package .package-list::-webkit-scrollbar {
+    display: none;
+  }
+  #Package .package-list {
+    scrollbar-width: none;
+  }
+}
+.package-wrapper {
+  position: relative;
+}
+.btn-geser {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: none;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 1.5rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#btn-prev { left: 0.25rem; }
+#btn-next { right: 0.25rem; }
+
+.faq-items1 img {
+  max-width: 120px;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+.faq-items2 img {
+  max-width: 120px;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+.faq-items3 img {
+  max-width: 120px;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+.faq-items4 img {
+  max-width: 120px;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+.mt-100px {
+  margin-top: 100px;
+}
+
+.mb-100px {
+  margin-bottom: 100px;
+}
+
+
+
+
 /*# sourceMappingURL=bootstrap.css.map */

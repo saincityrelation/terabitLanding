@@ -3,6 +3,24 @@
   * Copyright 2011-2021 The Bootstrap Authors (https://github.com/twbs/bootstrap/graphs/contributors)
   * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
   */
+(function () {
+      var list = document.querySelector("#Package .package-list");
+      var prev = document.getElementById("btn-prev");
+      var next = document.getElementById("btn-next");
+      if (!list || !prev || !next) return;
+      function step() {
+        var card = list.querySelector(":scope > div");
+        return card ? card.offsetWidth + 16 : list.clientWidth;
+      }
+      prev.addEventListener("click", function () {
+        list.scrollBy({ left: -step(), behavior: "smooth" });
+      });
+      next.addEventListener("click", function () {
+        list.scrollBy({ left: step(), behavior: "smooth" });
+      });
+    })();
+
+
 (function (global, factory) {
   typeof exports === 'object' && typeof module !== 'undefined' ? module.exports = factory(require('@popperjs/core')) :
   typeof define === 'function' && define.amd ? define(['@popperjs/core'], factory) :
